@@ -1,26 +1,26 @@
 # Adaptive-filter
-Developing adaptive filtering in GNU Octave and Matlab.
+Developing adaptive filtering for system identification in GNU Octave and Matlab.
 
-The algorithm is implemented inside a function adaptive_filter(), located in file adaptive_filter.m.
+The algorithm is implemented inside a function adaptive_filter(), located in file adaptive_filter.m .
 Its arguments are:
 1. x: input signal
 2. d: desired response, response of unknown filter to input x
-3. tol: maximum admited value of relative difference between two consecutive filters |h(n+1)-h(n)| / |h(n)|
+3. tol: maximum admited value of relative difference between two consecutive filters, |h(n+1)-h(n)| / |h(n)|
 
-4. Pmax: input: número máximo -1 de coeficientes na porção feed forward
-5. Qmax: input: número máximo de coeficientes na porção feedback
-6. varargin: input: argumento opcional: valor fixo de step size
+4. Pmax: número máximo -1 de coeficientes na porção feed forward
+5. Qmax: número máximo de coeficientes na porção feedback
+6. step size: input: argumento opcional: valor fixo de step size
 
 Its outputs are:
-1. y: output: saí­da do FA para entrada x
-2. w: output: filtro obtido
-3. filters: output: filtros intermediários calculados
-4. err: output: erros em cada amostra
-5. step: output: step size em cada amostra
-5. n: output: número de iterações usadas
+1. y: saí­da do FA para entrada x
+2. w: filtro obtido
+3. filters: filtros intermediários calculados
+4. err: erros em cada amostra
+5. step: step size em cada amostra
+5. n: número de iterações usadas
 
-You only need to run 'applied_in_music' in GNU-Octave or Matlab (but you need to change in code what is the music file).
-I am using adaptive filtering to perform system identification, "guessing" what "unknown" filter u was applied to a known input x (from ogg file)
+You can run an example by executing 'applied_in_music' in GNU-Octave or Matlab (but you need to change in code what is the music file).
+It uses adaptive filtering to perform system identification, "guessing" what "unknown" filter u was applied to a known input x (from ogg file)
 
 Currently, there are 3 branches:
 
