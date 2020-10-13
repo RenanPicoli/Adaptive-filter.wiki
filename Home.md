@@ -9,11 +9,13 @@ Its arguments are:
 3. tol: maximum admited value of relative difference between two consecutive filters, |h(n+1)-h(n)| / |h(n)|
 
 These inputs are available only in octave_IIR_filter (identification of IIR systems):
+
 4. Pmax: Pmax+1 is the maximum number of feed forward coefficients (a_0,...a_P)
 5. Qmax: Qmax is the maximum number of feedback coefficients (b_1,...,b_Q)
 6. step size: (optional) you can specify a constant value for step size
 
 This input is available only in octave and master branch:
+
 7. N: maximum number of coefficients of calculated FIR filter (equivalent to Pmax+1 of octave_IIR_filter)
 
 Its outputs are:
