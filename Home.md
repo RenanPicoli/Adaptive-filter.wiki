@@ -3,21 +3,28 @@ Developing adaptive filtering for system identification in GNU Octave and Matlab
 
 The algorithm is implemented inside a function adaptive_filter(), located in file adaptive_filter.m .
 Its arguments are:
+
 1. x: input signal
 2. d: desired response, response of unknown filter to input x
 3. tol: maximum admited value of relative difference between two consecutive filters, |h(n+1)-h(n)| / |h(n)|
 
-4. Pmax: número máximo -1 de coeficientes na porção feed forward
-5. Qmax: número máximo de coeficientes na porção feedback
-6. step size: input: argumento opcional: valor fixo de step size
+These inputs are available only in octave_IIR_filter (identification of IIR systems):
+4. Pmax: Pmax+1 is the maximum number of feed forward coefficients (a_0,...a_P)
+5. Qmax: Qmax is the maximum number of feedback coefficients (b_1,...,b_Q)
+6. step size: (optional) you can specify a constant value for step size
+
+This input is available only in octave and master branch:
+7. N: maximum number of coefficients of calculated FIR filter (equivalent to Pmax+1 of octave_IIR_filter)
 
 Its outputs are:
-1. y: saí­da do FA para entrada x
-2. w: filtro obtido
-3. filters: filtros intermediários calculados
-4. err: erros em cada amostra
-5. step: step size em cada amostra
-5. n: número de iterações usadas
+1. y: response of the final filter to input x
+2. w: final filter
+3. filters: intermediary filters calculated
+4. err: errors in each iteration: d(i)-y(i), where y(i) is an approximation of the response of the i-th filter to x(i)
+5. n: number of iterations performed
+
+This output is available only in octave_IIR_filter branch:
+6. step: step size used for each iteration
 
 You can run an example by executing 'applied_in_music' in GNU-Octave or Matlab (but you need to change in code what is the music file).
 It uses adaptive filtering to perform system identification, "guessing" what "unknown" filter u was applied to a known input x (from ogg file)
