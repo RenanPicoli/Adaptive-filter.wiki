@@ -10,9 +10,9 @@ Currently, there are 3 branches:
 
 * octave: FIR filter identification, written for Octave, laso uses NLMS method (see https://en.wikipedia.org/wiki/Least_mean_squares_filter#Normalized_least_mean_squares_filter_(NLMS) )
 
-<img src="https://user-images.githubusercontent.com/19754679/95883211-0d34ac80-0d51-11eb-81f6-ee26d30cb6cd.png" title="1st coefficient @octave" width="300" height="200">
+<img src="https://user-images.githubusercontent.com/19754679/95883211-0d34ac80-0d51-11eb-81f6-ee26d30cb6cd.png" title="1st coefficient @octave" width="400">
 
-<img src="https://user-images.githubusercontent.com/19754679/95883215-0e65d980-0d51-11eb-80e9-315dacefb32a.png" title="error dB @octave" width="300" height="200">
+<img src="https://user-images.githubusercontent.com/19754679/95883215-0e65d980-0d51-11eb-80e9-315dacefb32a.png" title="error dB @octave" width="400">
 
 * octave_IIR_filter: IIR filter identification, written for Octave. IIR identification is not a simple extension of FIR identification (the problem does not have a single solution). It implements a Full gradient IIR LMS algorithm, which results in a approximation of the system. Results are much better when you already know the system's number of poles and number of zeroes.
 
