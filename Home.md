@@ -17,4 +17,7 @@ Below we have a comparison between two strategies:
 1. constant step size
 2. variable step size (one half  of squared norm of the vector of previous inputs and previous outputs).
 
-
+<img src="https://user-images.githubusercontent.com/19754679/95886491-07d96100-0d55-11eb-9d16-a2e072018a76.png" title="comparison" width="800">
+<img src="https://user-images.githubusercontent.com/19754679/95886488-060f9d80-0d55-11eb-966d-e144329120fe.png" title="v" width="600" height="400">
+<img src="https://user-images.githubusercontent.com/19754679/95886490-07d96100-0d55-11eb-822c-a56f7955f1ea.png" title="2nd coefficient" width="600" height="400">
+<img src="https://user-images.githubusercontent.com/19754679/95886494-090a8e00-0d55-11eb-86aa-e258d4981e66.png" title="error dB" width="600" height="400">
